@@ -52,7 +52,7 @@ body {
   display: grid;
   align-content: start;
   justify-items: center;
-  padding-top: 8vh;
+  padding-top: 18vh;
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 42%,
       #14264d 0%,
@@ -587,7 +587,7 @@ footer {
 
 @media (max-width: 650px) {
   .portada {
-    padding-top: 6vh;
+    padding-top: 17vh;
   }
 
   .portada-contenido {
