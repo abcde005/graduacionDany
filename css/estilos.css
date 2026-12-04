@@ -50,7 +50,9 @@ body {
   inset: 0;
   z-index: 20;
   display: grid;
-  place-items: center;
+  align-content: start;
+  justify-items: center;
+  padding-top: 8vh;
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 42%,
       #14264d 0%,
@@ -80,12 +82,13 @@ body {
   width: min(700px, 92vw);
   padding: 12px;
   text-align: center;
+  transform: translateY(-24px);
 }
 
 .portada h1 {
   font: clamp(36px, 5vw, 56px) / 1.1 "Great Vibes", cursive;
   color: #fff9ee;
-  margin: 10px auto 14px;
+  margin: 4px auto 10px;
   text-shadow: 0 5px 25px rgba(0, 0, 0, 0.45);
 }
 
@@ -256,19 +259,24 @@ body {
 
 .marco-foto {
   position: relative;
-  width: 145px;
+  width: 150px;
+  max-width: 100%;
   height: auto;
   padding: 6px;
   margin: 22px auto;
   border: 1px solid var(--oro);
   background: #13264d;
   box-shadow: 0 15px 32px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
 }
 
 .marco-foto img {
   width: 100%;
   height: auto;
+  max-height: 220px;
+  object-fit: contain;
   display: block;
+  margin: 0 auto;
 }
 
 .iniciales {
@@ -578,14 +586,23 @@ footer {
 ========================================= */
 
 @media (max-width: 650px) {
+  .portada {
+    padding-top: 6vh;
+  }
+
+  .portada-contenido {
+    transform: translateY(0);
+    padding: 8px;
+  }
+
   .portada h1 {
     font-size: clamp(34px, 9vw, 44px);
-    margin: 8px auto 12px;
+    margin: 4px auto 8px;
   }
 
   .sobre-accion {
-    width: min(350px, 84vw);
-    margin: 12px auto;
+    width: min(310px, 80vw);
+    margin: 6px auto;
   }
 
   .accion-texto {
@@ -602,8 +619,8 @@ footer {
   }
 
   .marco-foto {
-    width: 118px;
-    height: 144px;
+    width: 135px;
+    height: auto;
     margin: 18px auto;
   }
 
